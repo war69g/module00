@@ -1,0 +1,24 @@
+1. NOTICE PERIOD IN THE LEASE
+- Tenant notice period: Three (3) months (Article 6.1; tenant may end the agreement at any time, delivered by recorded delivery with acknowledgement of receipt, bailiff's notice, or hand delivery against a signed receipt).
+- Landlord notice period: Six (6) months (Article 6.2, subject to conditions under the Housing Code).
+
+2. REDUCED NOTICE PERIOD
+- Possible: yes
+- Reason(s): Employer-mandated job relocation (and the home is in Light City, which is listed in the Appendix as a high-demand rental area). The reason must be stated in the notice letter with proof of relocation enclosed when sent.
+- Article(s) of the Housing Code: Article L-213 (specifically 2°, and also 1° for high-demand rental area; see also Article L-212 and Article L-210).
+
+3. EARLIEST DEPARTURE
+- Letter sent: today (Monday, December 7, 2026)
+- Estimated receipt by the landlord: in ~2-5 days by recorded delivery with acknowledgement of receipt (or in 0 days / today if delivered by hand against a signed receipt)
+- Earliest possible departure: in 1 month from the day the landlord receives the notice letter (around January 7-12, 2027, depending on receipt date)
+- Compatible with the move in 5 weeks: yes
+- Explanation: Under Article L-213 (2°), a job relocation reduces the notice period from three months to one month, and under Article L-214 the one-month notice period starts on the day the landlord receives the notice letter. Because a one-month period is shorter than five weeks, vacating within five weeks aligns with the reduced notice period (with rent and charges owed for the duration of the notice period under Article L-215).
+
+4. FORBIDDEN CLAUSES
+| Lease clause (article) | What it says | Housing Code article that forbids it |
+|------------------------|--------------|--------------------------------------|
+| Article 4.1 (Method of payment) | Requires paying rent exclusively by direct debit from the tenant's bank account | Article L-220(a) |
+| Article 4.2 (Late payment) | Automatically imposes a penalty of 10% of the rent per week of delay on any late payment | Article L-220(b) |
+| Article 7.5 (Pets) | Strictly forbids keeping any pet whatsoever in the home | Article L-220(c) (except dangerous species such as the Ravenous Bugblatter Beast of Traal) |
+| Article 7.3 (Insurance) | Requires insuring the home exclusively with VOGON INSURANCE, exclusive partner of Vogsphere Lettings | Article L-220(d) |
+```[cite: 1, 2, 3, 4]
